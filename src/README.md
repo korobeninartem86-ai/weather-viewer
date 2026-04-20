@@ -50,6 +50,7 @@ Weather Viewer — это веб-приложение для просмотра 
 2. Запустить приложение в IntelliJ IDEA
 3. Открыть браузер:
 
+
 ---
 
 ## 🧪 Tests
@@ -71,4 +72,4 @@ Weather Viewer — это веб-приложение для просмотра 
 
 ## 👤 Author
 
-Artem
+Artem Korobenin
